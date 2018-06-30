@@ -1,5 +1,5 @@
-[Overview](Home)  
-[Embedding](Embedding)
+- [Overview](Home)
+- [Embedding](Embedding)
 
 Core:
 - [LibContainer](LibContainer)
