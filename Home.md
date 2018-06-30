@@ -15,7 +15,7 @@ In addition, there are a few utilities:
 - [Event](Event) - Easy event handling
 - [Item](Item) - Easy item data retrieval
 
-Most of these parts are mixins, so there is a chain of dependencies between the parts.  
+The above parts and utilities are mixins, so there is a chain of dependencies between them.  
 This separation makes it easier to maintain, and allows significant manipulation power in layouts.
 
 There's also a host of bundled widgets:
