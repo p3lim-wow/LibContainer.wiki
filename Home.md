@@ -1,7 +1,6 @@
 This is the wiki for the LibContainer framework.
 
-The framework is inteded to be distributed **ONLY** in an embedded fashion, and will complain when multiple instances of itself is present.  
-See the [embedding page](Embedding) for guidance.
+The framework is inteded to be distributed **ONLY** in an embedded fashion, and will complain when multiple instances of itself is present. See the [embedding page](Embedding) for guidance.
 
 The framework is comprised of the following parts:
 - [LibContainer](LibContainer) - The core of the framework
