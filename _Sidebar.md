@@ -17,8 +17,8 @@ Utilities:
 
 Widgets:
 - [Assign](Assign)
-- [Auto-deposit](Auto-deposit)
-- [Auto-vendor](Auto-vendor)
+- [Auto Deposit](AutoDeposit)
+- [Auto Vendor](AutoVendor)
 - [Bags](Bags)
 - [Currencies](Currencies)
 - [Deposit](Deposit)
