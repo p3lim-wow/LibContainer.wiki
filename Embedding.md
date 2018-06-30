@@ -13,7 +13,8 @@ externals:
     tag: latest
 ```
 
-See [this article](https://authors.curseforge.com/docs/packaging) for more information (scroll down to "_File Packaging Configuration_").
+See [this article](https://authors.curseforge.com/docs/packaging) for more information (scroll down to "_File Packaging Configuration_").  
+Also see the [utilities sub-directory](https://github.com/p3lim-wow/Backpack/tree/master/utils) from the layout [Backpack](https://github.com/p3lim-wow/Backpack) as an example on how to develop without _actually_ embedding the framework.
 
 ### Manual
 
