@@ -16,7 +16,7 @@ Utilities:
 - [Item](Item)
 
 Widgets:
-- [Assigning](Assigning)
+- [Assign](Assign)
 - [Auto-deposit](Auto-deposit)
 - [Auto-vendor](Auto-vendor)
 - [Bags](Bags)
