@@ -7,7 +7,7 @@ The framework is comprised of the following parts:
 - [Parent](Parent) - Parent object for bags/bank
 - [Bag](Bag) - Bags associated with a [Parent](Parent)
 - [Slot](Slot) - Slots associated with a [Bag](Bag)
-- [Category](Category) - Categories representing [Slot](Slot)
+- [Category](Category) - Categories representing [Slots](Slot)
 - [Container](Container) - Containers containing [Categories](Category)' [Slots](Slot)
 
 In addition, there are a few utilities:
