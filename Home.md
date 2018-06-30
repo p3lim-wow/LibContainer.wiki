@@ -20,8 +20,8 @@ This separation makes it easier to maintain, and allows significant manipulation
 
 There's also a host of bundled widgets:
 - [Assign](Assign)
-- [Auto-deposit](Auto-deposit)
-- [Auto-vendor](Auto-vendor)
+- [Auto Deposit](AutoDeposit)
+- [Auto Vendor](AutoVendor)
 - [Bags](Bags)
 - [Currencies](Currencies)
 - [Deposit](Deposit)
