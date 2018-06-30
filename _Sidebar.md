@@ -1,3 +1,6 @@
+[Home](Home)  
+[Embedding](Embedding)
+
 Core:
 - [LibContainer](LibContainer)
 - [Parent](Parent)
