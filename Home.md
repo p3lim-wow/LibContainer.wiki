@@ -5,10 +5,10 @@ The framework is inteded to be distributed **ONLY** in an embedded fashion, and 
 The framework is comprised of the following parts:
 - [LibContainer](LibContainer) - The core of the framework
 - [Parent](Parent) - Parent object for bags/bank
-- [Bag](Bag) - Bags associated with a Parent
-- [Slot](Slot) - Slots associated with a Bag
-- [Category](Category) - Categories representing Slots
-- [Container](Container) - Containers containing Categories' Slots
+- [Bag](Bag) - Bags associated with a [Parent](Parent)
+- [Slot](Slot) - Slots associated with a [Bag](Bag)
+- [Category](Category) - Categories representing [Slot](Slot)
+- [Container](Container) - Containers containing [Categories](Category)' [Slots](Slot)
 
 In addition, there are a few utilities:
 - [Callback](Callback) - Enabling callbacks in layouts
