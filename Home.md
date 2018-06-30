@@ -1,1 +1,20 @@
-Welcome to the LibContainer wiki!
+This is the wiki for the LibContainer framework.
+
+The framework is inteded to be distributed **ONLY** in an embedded fashion, and will complain when multiple instances of itself is present.  
+See the [embedding page](Embedding) for guidance.
+
+The framework is comprised of the following parts:
+- [LibContainer](LibContainer) - The core of the framework
+- [Parent](Parent) - Parent object for bags/bank
+- [Bag](Bag) - Bags associated with a Parent
+- [Slot](Slot) - Slots associated with a Bag
+- [Category](Category) - Categories representing Slots
+- [Container](Container) - Containers containing Categories' Slots
+
+In addition, there are a few utilities:
+- [Callback](Callback) - Enabling callbacks in layouts
+- [Event](Event) - Easy event handling
+- [Item](Item) - Easy item data handling (total ripoff from FrameXML/ObjectAPI/Item.lua)
+
+Most of these parts are mixins, so there is a chain of dependencies between the parts.  
+This separation makes it easier to maintain, and allows significant manipulation power in layouts.
