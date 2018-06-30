@@ -18,4 +18,17 @@ In addition, there are a few utilities:
 Most of these parts are mixins, so there is a chain of dependencies between the parts.  
 This separation makes it easier to maintain, and allows significant manipulation power in layouts.
 
+There's also a host of bundled widgets:
+- [Assign](Assign)
+- [Auto-deposit](Auto-deposit)
+- [Auto-vendor](Auto-vendor)
+- [Bags](Bags)
+- [Currencies](Currencies)
+- [Deposit](Deposit)
+- [Free Slots](FreeSlots)
+- [Money](Money)
+- [Positioning](Positioning)
+- [Restack](Restack)
+- [Search](Search)
+
 See [example layout implementations](Examples) for a quick tutorial to get started.
