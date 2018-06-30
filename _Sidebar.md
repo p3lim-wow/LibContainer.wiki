@@ -14,3 +14,16 @@ Utilities:
 - [Callback](Callback)
 - [Event](Event)
 - [Item](Item)
+
+Widgets:
+- [Assigning](Assigning)
+- [Auto-deposit](Auto-deposit)
+- [Auto-vendor](Auto-vendor)
+- [Bags](Bags)
+- [Currencies](Currencies)
+- [Deposit](Deposit)
+- [Free Slots](FreeSlots)
+- [Money](Money)
+- [Positioning](Positioning)
+- [Restack](Restack)
+- [Search](Search)
