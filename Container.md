@@ -1,1 +1,171 @@
-# NYI
+### Container:AddSlot(Slot)
+
+Adds a Slot to the container and marks the container as "dirty".
+
+* Slot - Slot object to add to the container (Slot)
+
+
+### Container:RemoveSlot(Slot)
+
+Removes a Slot from the container and marks the container as "dirty".
+
+* Slot - Slot object to add to the container (Slot)
+
+
+### Container:SetDirty(flag)
+
+Sets the container as "dirty", which means it will be updated in the next update cycle.
+
+* flag - true/false if the container should be marked as "dirty" (boolean)
+
+
+### Container:IsDirty()
+
+Returns true/false if the Container is "dirty" or not.
+
+
+### Container:UpdateSize()
+
+Updates the size of the Container based on the number of Slots it has attached to itself.
+
+
+### Container:UpdateSlotPositions()
+
+Updates the positions of the Slots the Container has attached to itself.
+
+
+### Container:SetMaxColumns(numColumns)
+
+Sets the maximum amount of columns the Container should display before wrapping to a new row.
+
+* numColumns - number of columns (integer, default = 8)
+
+
+### Container:GetMaxColumns()
+
+Returns the number of columns the Container should display before wrapping to a new row.
+
+
+### Container:SetRelPoint(relPoint)
+
+Sets relative point where the Container should anchor to the Parent.
+
+* relPoint - relative point (string, default = 'BOTTOMRIGHT')
+
+
+### Container:GetRelPoint()
+
+Returns the relative point where the Container should anchor to the Parent.
+
+
+### Container:SetGrowDirection(x, y)
+
+Sets the horizontal and vertical directions the containers should grow.
+
+* x - horizontal grow direction (string|integer, default = -1|'LEFT')
+* y - vertical grow direction (string|integer, default = 1|'UP')
+
+
+### Container:GetGrowDirection()
+
+Returns the horizontal and vertical integers for the directions the container should grow.
+
+
+### Container:SetSpacing(x[, y])
+
+Sets the horizontal and vertical spacing between containers.
+
+* x - horizontal spacing (integer, default = 2)
+* y - vertical spacing (integer, default = x|2)
+
+
+### Container:GetSpacing()
+
+Returns the horizontal and vertical integers for the spacing between containers.
+
+
+### Container:SetPadding(x[, y])
+
+Sets the horizontal and vertical padding within containers.
+
+* x - horizontal padding (integer, default = 5)
+* y - vertical padding (integer, default = x|5)
+
+
+### Container:GetPadding()
+
+Returns the horizontal and vertical integers for the padding within containers.
+
+
+### Container:GetName()
+
+Returns the name for the Category the container represents.
+
+
+### Container:GetLocalizedName()
+
+Returns the localized name for the Category the container represents.
+
+
+### Container:SetSlotSize(width[, height])
+
+Sets the width and height of the Slots in the container.
+
+* width - width of the slot (integer, default = 37)
+* height - height of the slot (integer, default = width|37)
+
+
+### Container:GetSlotSize()
+
+Returns the width and height of the Slots in the container.
+
+
+### Container:SetSlotRelPoint(relPoint)
+
+Sets relative point where the Slot should anchor to the container.
+
+* relPoint - relative point (string, default = 'TOPLEFT')
+
+
+### Container:GetSlotRelPoint()
+
+Returns the relative point where the Slot should anchor to the container.
+
+
+### Container:SetSlotSpacing(x[, y])
+
+Sets the horizontal and vertical spacing between Slots.
+
+* x - horizontal spacing (integer, default = 4)
+* y - vertical spacing (integer, default = x|4)
+
+
+### Container:GetSlotSpacing()
+
+Returns the horizontal and vertical integers for the spacing between Slots.
+
+
+### Container:SetSlotPadding(x[, y])
+
+Sets the horizontal and vertical padding for Slots within the container.
+
+* x - horizontal padding (integer, default = 10)
+* y - vertical padding (integer, default = x|10)
+
+
+### Container:GetSlotPadding()
+
+Returns the horizontal and vertical padding for Slots within the container.
+
+
+### Container:SetSlotGrowDirection(x, y)
+
+Sets the horizontal and vertical directions the Slots should grow.
+
+* x - horizontal grow direction (string|integer, default = 1|'RIGHT')
+* y - vertical grow direction (string|integer, default = -1|'DOWN')
+
+
+### Container:GetSlotGrowDirection()
+
+Returns the horizontal and vertical integers for the directions the Slots should grow.
