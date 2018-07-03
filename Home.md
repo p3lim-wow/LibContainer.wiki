@@ -9,7 +9,6 @@ The framework is comprised of the following parts:
 - [Slot](Slot) - Slots associated with a [Bag](Bag)
 - [Category](Category) - Categories representing [Slots](Slot)
 - [Container](Container) - Containers containing [Categories](Category)' [Slots](Slot)
-- [Widget](Widget) - Widgets displayed on [Containers](Container)
 
 In addition, there are a few utilities:
 - [Callback](Callback) - Enabling callbacks in layouts
@@ -19,17 +18,6 @@ In addition, there are a few utilities:
 The above parts and utilities are mixins, so there is a chain of dependencies between them.  
 This separation makes it easier to maintain, and allows significant manipulation power in layouts.
 
-There's also a host of bundled widgets:
-- [Assign](Assign)
-- [Auto Deposit](AutoDeposit)
-- [Auto Vendor](AutoVendor)
-- [Bags](Bags)
-- [Currencies](Currencies)
-- [Deposit](Deposit)
-- [Free Slots](FreeSlots)
-- [Money](Money)
-- [Positioning](Positioning)
-- [Restack](Restack)
-- [Search](Search)
+There's also a host of bundled [Widgets](Widget), which can be displayed on [Containers](Container).
 
 See [example layout implementations](Examples) for a quick tutorial to get started.
