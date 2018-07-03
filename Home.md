@@ -9,6 +9,7 @@ The framework is comprised of the following parts:
 - [Slot](Slot) - Slots associated with a [Bag](Bag)
 - [Category](Category) - Categories representing [Slots](Slot)
 - [Container](Container) - Containers containing [Categories](Category)' [Slots](Slot)
+- [Widget](Widget) - Widgets displayed on [Containers](Container)
 
 In addition, there are a few utilities:
 - [Callback](Callback) - Enabling callbacks in layouts
