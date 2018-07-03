@@ -57,3 +57,8 @@ Returns a (filtered) table of all categories.
 The table is indexed by the category index and valued with the Category data table.
 
 Any categories that has been ignored on the Parent will not be included.
+
+
+### Parent:GetType()
+
+Returns 'bags' or 'bank' depending on which type of parent it is.
