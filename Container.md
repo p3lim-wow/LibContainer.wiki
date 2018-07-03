@@ -12,6 +12,11 @@ Removes a Slot from the container and marks the container as "dirty".
 * Slot - Slot object to add to the container (Slot)
 
 
+### Container:GetSlots()
+
+Returns a table of all slots associated witht he container's category.
+
+
 ### Container:SetDirty(flag)
 
 Sets the container as "dirty", which means it will be updated in the next update cycle.
@@ -84,17 +89,20 @@ Sets the horizontal and vertical spacing between containers.
 Returns the horizontal and vertical integers for the spacing between containers.
 
 
-### Container:SetPadding(x[, y])
+### Container:SetPadding(left[, right][, top][, bottom])
 
 Sets the horizontal and vertical padding within containers.
 
-* x - horizontal padding (integer, default = 5)
-* y - vertical padding (integer, default = x|5)
+* left   - horizontal padding (integer, default = 5)
+* right  - horizontal padding (integer, default = left)
+* top    - vertical padding (integer, default = left)
+* bottom - vertical padding (integer, default = top)
 
 
 ### Container:GetPadding()
 
-Returns the horizontal and vertical integers for the padding within containers.
+Returns the horizontal and vertical integers for the four padding sides within containers.  
+Order: Left, Right, Up, Down
 
 
 ### Container:GetName()
@@ -169,3 +177,24 @@ Sets the horizontal and vertical directions the Slots should grow.
 ### Container:GetSlotGrowDirection()
 
 Returns the horizontal and vertical integers for the directions the Slots should grow.
+
+
+### Container:AddWidget(name)
+
+Creates and returns a new object for the widget with the given name.
+
+* name - name of the widget (string)
+
+
+### Container:EnableWidget(name)
+
+Enables the widget by name.
+
+* name - name of widget (string)
+
+
+### Container:DisableWidget(name)
+
+Disables the widget by name.
+
+* name - name of widget (string)

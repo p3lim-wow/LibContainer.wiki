@@ -10,6 +10,14 @@ Set the global name for the database.
 Resets the database back to the defaults.
 
 
+### LibContainer:SetVariable(key, value)
+
+
+
+### LibContainer:GetVariable(key)
+
+
+
 ### LibContainer:AddCategory(index, name[, localizedName], filterFunc[, sortFunc])
 
 Adds a category for the slots to be sorted and displayed within.
@@ -48,3 +56,13 @@ Creates and returns a new Parent.
 * containerType - type of Parent to represent (string, 'bags'|'bank')
 * name          - name of the Parent (string, optional, default = parent AddOn name + containerType)
 * parent        - parent for the Parent frame (frame|string, optional, default = UIParent)
+
+
+### LibContainer:RegisterWidget(name, enableFunc, disableFunc, updateFunc)
+
+Registers a new widget with the given name.
+
+* name        - name of the new widget (string)
+* enableFunc  - function which is run when the widget is created (function)
+* disableFunc - function which is run when the widget is disabled (function, optional)
+* updateFunc  - function which is run on event updates (function, optional)

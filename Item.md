@@ -65,6 +65,16 @@ Returns the number of items in the non-empty Item's location.
 Returns true/false if the the non-empty Item is locked or not.
 
 
+### Item:GetItemValue()
+
+Returns the merchant sell value of the non-empty Item.
+
+
+### Item:IsItemValuable()
+
+Returns true/false if the non-empty Item is valuable or not.
+
+
 ### Item:GetItemQuestID()
 
 Returns the non-empty Item's quest identifier, if any.
