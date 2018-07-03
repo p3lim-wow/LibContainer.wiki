@@ -9,6 +9,7 @@ Core:
 - [Slot](Slot)
 - [Category](Category)
 - [Container](Container)
+- [Widget](Widget)
 
 Utilities:
 - [Callback](Callback)
