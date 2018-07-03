@@ -1,30 +1,11 @@
-### Slot:UpdateVisibility()
+### Slot:UpdateCooldown()
 
-Updates the visibility and hides/shows and updates the Slot.  
-If the Slot is updated, its Category will be updated as well.
-
-
-### Slot:Update()
-
-Updates a Slot.  
-This is intended for updating its children's parameters.
+Updates the cooldown for the Slot.
 
 
-### Slot:UpdateLock()
+### Slot:RemoveCategory()
 
-Updates the locked status of the Slot.
-
-
-### Slot:SetCategory(categoryIndex)
-
-Adds the Slot to the given Container.
-
-* categoryIndex - category index the Slot should be attached to a Container for (integer)
-
-
-### Slot:GetCategory()
-
-Returns the category index the Slot is attached to a Container for.
+Removes the Slot from the current Container it is attached to.
 
 
 ### Slot:UpdateCategory()
@@ -34,11 +15,39 @@ to the new one.
 Any categories disabled on the Parent will not be traversed.
 
 
-### Slot:RemoveCategory()
+### Slot:GetCategory()
 
-Removes the Slot from the current Container it is attached to.
+Returns the category index the Slot is attached to a Container for.
 
 
-### Slot:UpdateCooldown()
+### Slot:SetCategory(categoryIndex)
 
-Updates the cooldown for the Slot.
+Adds the Slot to the given Container.
+
+* categoryIndex - category index the Slot should be attached to a Container for (integer)
+
+
+### Slot:UpdateLock()
+
+Updates the locked status of the Slot.
+
+
+### Slot:Update()
+
+Updates a Slot.  
+This is intended for updating its children's parameters.
+
+
+### Slot:UpdateVisibility()
+
+Updates the visibility and hides/shows and updates the Slot.  
+If the Slot is updated, its Category will be updated as well.
+
+
+The Slot mixin is the bread and butter of LibContainer, it's the mixin that essentially becomes
+the Slot objects that the users see whenever they open their bags.
+
+Performance and efficiency is a high priority for this mixin, and as such, most of the data is
+cached in some form, and updates are only done in batches to prevent unnecessary updates.
+
+Slots are parented to a [Bag](Bag), and are anchored to [Containers](Container).

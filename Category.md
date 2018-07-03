@@ -1,6 +1,8 @@
-### Category:GetName()
+### Category:Rename(localizedName)
 
-Returns the name of the category.
+Sets the localized name for a category.
+
+* localizedName - localized name of the category (string)
 
 
 ### Category:GetLocalizedName()
@@ -8,8 +10,12 @@ Returns the name of the category.
 Returns the localized name of the category.
 
 
-### Category:Rename(localizedName)
+### Category:GetName()
 
-Sets the localized name for a category.
+Returns the name of the category.
 
-* localizedName - localized name of the category (string)
+
+The Category mixin is the main selling point of LibContainer. Unlike most bag addons that exists,
+LibContainer bases the entire layout upon separating [Slots](Slot) into categories, which are
+displayed in [Containers](Container), instead of either showing entire bags, or all-in-one solutions
+(both of which are technically possible to do in LibContainer as well).

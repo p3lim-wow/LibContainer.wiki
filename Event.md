@@ -1,10 +1,9 @@
-### Event:RegisterEvent(event, handler)
+### Event:TriggerEvent(event[, ...])
 
-Registers an event which the handler will be triggered for.  
-If the handler returns true, Event:UnregisterEvent() will be executed.
+Trigger registered handler(s) with the given event and optional parameters.
 
-* event   - event to register (string)
-* handler - handler the event should trigger (function)
+* event - name of the event to trigger (string)
+* ...   - additional parameter(s) to pass to the handler(s) (optional)
 
 
 ### Event:UnregisterEvent(event, handler)
@@ -15,9 +14,13 @@ Unregisters an event for the given handler.
 * handler - handler the triggering event (function)
 
 
-### Event:TriggerEvent(event[, ...])
+### Event:RegisterEvent(event, handler)
 
-Trigger registered handler(s) with the given event and optional parameters.
+Registers an event which the handler will be triggered for.  
+If the handler returns true, Event:UnregisterEvent() will be executed.
 
-* event - name of the event to trigger (string)
-* ...   - additional parameter(s) to pass to the handler(s) (optional)
+* event   - event to register (string)
+* handler - handler the event should trigger (function)
+
+
+The Event mixin allows easy management of game events and the functions they call once triggered.

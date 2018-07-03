@@ -1,92 +1,102 @@
-### Container:AddSlot(Slot)
+### Container:DisableWidget(name)
 
-Adds a Slot to the container and marks the container as "dirty".
+Disables the widget by name.
 
-* Slot - Slot object to add to the container (Slot)
-
-
-### Container:RemoveSlot(Slot)
-
-Removes a Slot from the container and marks the container as "dirty".
-
-* Slot - Slot object to add to the container (Slot)
+* name - name of widget (string)
 
 
-### Container:GetSlots()
+### Container:EnableWidget(name)
 
-Returns a table of all slots associated witht he container's category.
+Enables the widget by name.
 
-
-### Container:SetDirty(flag)
-
-Sets the container as "dirty", which means it will be updated in the next update cycle.
-
-* flag - true/false if the container should be marked as "dirty" (boolean)
+* name - name of widget (string)
 
 
-### Container:IsDirty()
+### Container:AddWidget(name)
 
-Returns true/false if the Container is "dirty" or not.
+Creates and returns a new object for the widget with the given name.
 
-
-### Container:UpdateSize()
-
-Updates the size of the Container based on the number of Slots it has attached to itself.
+* name - name of the widget (string)
 
 
-### Container:UpdateSlotPositions()
+### Container:GetSlotGrowDirection()
 
-Updates the positions of the Slots the Container has attached to itself.
-
-
-### Container:SetMaxColumns(numColumns)
-
-Sets the maximum amount of columns the Container should display before wrapping to a new row.
-
-* numColumns - number of columns (integer, default = 8)
+Returns the horizontal and vertical integers for the directions the Slots should grow.
 
 
-### Container:GetMaxColumns()
+### Container:SetSlotGrowDirection(x, y)
 
-Returns the number of columns the Container should display before wrapping to a new row.
+Sets the horizontal and vertical directions the Slots should grow.
 
-
-### Container:SetRelPoint(relPoint)
-
-Sets relative point where the Container should anchor to the Parent.
-
-* relPoint - relative point (string, default = 'BOTTOMRIGHT')
+* x - horizontal grow direction (string|integer, default = 1|'RIGHT')
+* y - vertical grow direction (string|integer, default = -1|'DOWN')
 
 
-### Container:GetRelPoint()
+### Container:GetSlotPadding()
 
-Returns the relative point where the Container should anchor to the Parent.
-
-
-### Container:SetGrowDirection(x, y)
-
-Sets the horizontal and vertical directions the containers should grow.
-
-* x - horizontal grow direction (string|integer, default = -1|'LEFT')
-* y - vertical grow direction (string|integer, default = 1|'UP')
+Returns the horizontal and vertical padding for Slots within the container.
 
 
-### Container:GetGrowDirection()
+### Container:SetSlotPadding(x[, y])
 
-Returns the horizontal and vertical integers for the directions the container should grow.
+Sets the horizontal and vertical padding for Slots within the container.
 
-
-### Container:SetSpacing(x[, y])
-
-Sets the horizontal and vertical spacing between containers.
-
-* x - horizontal spacing (integer, default = 2)
-* y - vertical spacing (integer, default = x|2)
+* x - horizontal padding (integer, default = 10)
+* y - vertical padding (integer, default = x|10)
 
 
-### Container:GetSpacing()
+### Container:GetSlotSpacing()
 
-Returns the horizontal and vertical integers for the spacing between containers.
+Returns the horizontal and vertical integers for the spacing between Slots.
+
+
+### Container:SetSlotSpacing(x[, y])
+
+Sets the horizontal and vertical spacing between Slots.
+
+* x - horizontal spacing (integer, default = 4)
+* y - vertical spacing (integer, default = x|4)
+
+
+### Container:GetSlotRelPoint()
+
+Returns the relative point where the Slot should anchor to the container.
+
+
+### Container:SetSlotRelPoint(relPoint)
+
+Sets relative point where the Slot should anchor to the container.
+
+* relPoint - relative point (string, default = 'TOPLEFT')
+
+
+### Container:GetSlotSize()
+
+Returns the width and height of the Slots in the container.
+
+
+### Container:SetSlotSize(width[, height])
+
+Sets the width and height of the Slots in the container.
+
+* width - width of the slot (integer, default = 37)
+* height - height of the slot (integer, default = width|37)
+
+
+### Container:GetLocalizedName()
+
+Returns the localized name for the Category the container represents.
+
+
+### Container:GetName()
+
+Returns the name for the Category the container represents.
+
+
+### Container:GetPadding()
+
+Returns the horizontal and vertical integers for the four padding sides within containers.  
+Order: Left, Right, Up, Down
 
 
 ### Container:SetPadding(left[, right][, top][, bottom])
@@ -99,102 +109,100 @@ Sets the horizontal and vertical padding within containers.
 * bottom - vertical padding (integer, default = top)
 
 
-### Container:GetPadding()
+### Container:GetSpacing()
 
-Returns the horizontal and vertical integers for the four padding sides within containers.  
-Order: Left, Right, Up, Down
-
-
-### Container:GetName()
-
-Returns the name for the Category the container represents.
+Returns the horizontal and vertical integers for the spacing between containers.
 
 
-### Container:GetLocalizedName()
+### Container:SetSpacing(x[, y])
 
-Returns the localized name for the Category the container represents.
+Sets the horizontal and vertical spacing between containers.
 
-
-### Container:SetSlotSize(width[, height])
-
-Sets the width and height of the Slots in the container.
-
-* width - width of the slot (integer, default = 37)
-* height - height of the slot (integer, default = width|37)
+* x - horizontal spacing (integer, default = 2)
+* y - vertical spacing (integer, default = x|2)
 
 
-### Container:GetSlotSize()
+### Container:GetGrowDirection()
 
-Returns the width and height of the Slots in the container.
-
-
-### Container:SetSlotRelPoint(relPoint)
-
-Sets relative point where the Slot should anchor to the container.
-
-* relPoint - relative point (string, default = 'TOPLEFT')
+Returns the horizontal and vertical integers for the directions the container should grow.
 
 
-### Container:GetSlotRelPoint()
+### Container:SetGrowDirection(x, y)
 
-Returns the relative point where the Slot should anchor to the container.
+Sets the horizontal and vertical directions the containers should grow.
 
-
-### Container:SetSlotSpacing(x[, y])
-
-Sets the horizontal and vertical spacing between Slots.
-
-* x - horizontal spacing (integer, default = 4)
-* y - vertical spacing (integer, default = x|4)
+* x - horizontal grow direction (string|integer, default = -1|'LEFT')
+* y - vertical grow direction (string|integer, default = 1|'UP')
 
 
-### Container:GetSlotSpacing()
+### Container:GetRelPoint()
 
-Returns the horizontal and vertical integers for the spacing between Slots.
-
-
-### Container:SetSlotPadding(x[, y])
-
-Sets the horizontal and vertical padding for Slots within the container.
-
-* x - horizontal padding (integer, default = 10)
-* y - vertical padding (integer, default = x|10)
+Returns the relative point where the Container should anchor to the Parent.
 
 
-### Container:GetSlotPadding()
+### Container:SetRelPoint(relPoint)
 
-Returns the horizontal and vertical padding for Slots within the container.
+Sets relative point where the Container should anchor to the Parent.
 
-
-### Container:SetSlotGrowDirection(x, y)
-
-Sets the horizontal and vertical directions the Slots should grow.
-
-* x - horizontal grow direction (string|integer, default = 1|'RIGHT')
-* y - vertical grow direction (string|integer, default = -1|'DOWN')
+* relPoint - relative point (string, default = 'BOTTOMRIGHT')
 
 
-### Container:GetSlotGrowDirection()
+### Container:GetMaxColumns()
 
-Returns the horizontal and vertical integers for the directions the Slots should grow.
-
-
-### Container:AddWidget(name)
-
-Creates and returns a new object for the widget with the given name.
-
-* name - name of the widget (string)
+Returns the number of columns the Container should display before wrapping to a new row.
 
 
-### Container:EnableWidget(name)
+### Container:SetMaxColumns(numColumns)
 
-Enables the widget by name.
+Sets the maximum amount of columns the Container should display before wrapping to a new row.
 
-* name - name of widget (string)
+* numColumns - number of columns (integer, default = 8)
 
 
-### Container:DisableWidget(name)
+### Container:UpdateSlotPositions()
 
-Disables the widget by name.
+Updates the positions of the Slots the Container has attached to itself.
 
-* name - name of widget (string)
+
+### Container:UpdateSize()
+
+Updates the size of the Container based on the number of Slots it has attached to itself.
+
+
+### Container:IsDirty()
+
+Returns true/false if the Container is "dirty" or not.
+
+
+### Container:SetDirty(flag)
+
+Sets the container as "dirty", which means it will be updated in the next update cycle.
+
+* flag - true/false if the container should be marked as "dirty" (boolean)
+
+
+### Container:GetSlots()
+
+Returns a table of all slots associated witht he container's category.
+
+
+### Container:RemoveSlot(Slot)
+
+Removes a Slot from the container and marks the container as "dirty".
+
+* Slot - Slot object to add to the container (Slot)
+
+
+### Container:AddSlot(Slot)
+
+Adds a Slot to the container and marks the container as "dirty".
+
+* Slot - Slot object to add to the container (Slot)
+
+
+The Container mixin is the user-facing part of [Categories](Category), and it mostly serves as a
+anchor point for all the [Slots](Slot) of a given [Category](Category).
+
+Performance and efficiency are top priorities for this mixin, as it needs to resize and position
+itself, as well as all the [Slots](Slot) that are anchored to it. As such, it's only updated when
+there's been a [Slot](Slot) change.
