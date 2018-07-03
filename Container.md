@@ -238,3 +238,11 @@ Enables the widget by name.
 Disables the widget by name.
 
 * name - name of widget (string)
+
+***
+
+### Container:UpdateWidget(name)
+
+Updates the widget by name.
+
+* name - name of widget (string)
