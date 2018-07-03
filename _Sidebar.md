@@ -9,14 +9,13 @@ Core:
 - [Slot](Slot)
 - [Category](Category)
 - [Container](Container)
-- [Widget](Widget)
 
 Utilities:
 - [Callback](Callback)
 - [Event](Event)
 - [Item](Item)
 
-Widgets:
+[Widgets](Widget):
 - [Assign](Assign)
 - [Auto Deposit](AutoDeposit)
 - [Auto Vendor](AutoVendor)
