@@ -110,11 +110,6 @@ Returns the non-empty Item's class identifier.
 Returns the non-empty Item's sub-class identifier.
 
 
-### Item:CacheItemInfo()
-
-Caches generic item information.
-
-
 ### Item:CacheItemQuestInfo()
 
 Caches quest-related item information.
@@ -128,3 +123,15 @@ Caches intantly available item information.
 ### Item:Clear()
 
 Clears all cached item information.
+
+
+### Item:ClearCache()
+
+Clears all variable item information.
+
+
+### Item:ContinueOnItemLoad(callback)
+
+Executes the callback once the item has been loaded on the client.
+
+* callback - callback function (function)
