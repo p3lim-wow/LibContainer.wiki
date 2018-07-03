@@ -59,6 +59,13 @@ The table is indexed by the category index and valued with the Category data tab
 Any categories that has been ignored on the Parent will not be included.
 
 
+### Parent:DisableCategories(...)
+
+Disables one or more categories by name from the Parent containers.
+
+* ... - category name(s) (string)
+
+
 ### Parent:GetType()
 
 Returns 'bags' or 'bank' depending on which type of parent it is.
