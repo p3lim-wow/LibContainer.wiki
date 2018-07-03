@@ -1,19 +1,65 @@
-### Parent:AddFreeSlot()
+The Parent mixin is the lowest object the layout has to interact with.  
+The layout would typically want to create two separate parents - one for bags, one for bank.  
+Once created, the Parent serves as the ground layer for the entirety of LibContainer, and it's
+where the layout starts to adjust preferences and hook into the rest of the mixins with [Callbacks](Callback).
 
-Adds a [Free Slots](FreeSlots) widget to the Inventory [Container](Container).
+***
 
+### Parent:CreateBag(bagID)
 
-### Parent:GetType()
+Creates and returns a new bag for the Parent.
 
-Returns 'bags' or 'bank' depending on which type of parent it is.
+* bagID - identifier for the bag to create (integer)
 
+***
 
-### Parent:DisableCategories(...)
+### Parent:GetBag(bagID)
 
-Disables one or more categories by name from the Parent containers.
+Returns the bag by identifier.
 
-* ... - category name(s) (string)
+* bagID - identifier for the bag (integer)
 
+***
+
+### Parent:GetBags()
+
+Returns a table of all bags on the Parent.  
+The table is indexed by the bag identifier and valued with the Bag object.
+
+***
+
+### Parent:UpdateContainerPositions()
+
+Updates all (visible) container positions for the Parent.
+
+***
+
+### Parent:UpdateContainers()
+
+Initializes a update chain for all "dirty" Containers.
+
+***
+
+### Parent:GetContainer(categoryIndex)
+
+Returns the Container object for the given category.
+
+* categoryIndex - index of the category the container represents (integer)
+
+***
+
+### Parent:GetContainers()
+
+Returns a table of all Containers.  
+The table is indexed by the category index and valued with the Container object.
+
+***
+
+### Parent:CreateContainers()
+
+Creates containers for all registered categories for the Parent.
+
+***
 
 ### Parent:GetCategories()
 
@@ -22,56 +68,22 @@ The table is indexed by the category index and valued with the Category data tab
 
 Any categories that has been ignored on the Parent will not be included.
 
+***
 
-The Parent mixin is the lowest object the layout has to interact with.  
-The layout would typically want to create two separate parents - one for bags, one for bank.  
-Once created, the Parent serves as the ground layer for the entirety of LibContainer, and it's
-where the layout starts to adjust preferences and hook into the rest of the mixins with [Callbacks](Callback).
+### Parent:DisableCategories(...)
 
+Disables one or more categories by name from the Parent containers.
 
-### Parent:CreateContainers()
+* ... - category name(s) (string)
 
-Creates containers for all registered categories for the Parent.
+***
 
+### Parent:GetType()
 
-### Parent:GetContainers()
+Returns 'bags' or 'bank' depending on which type of parent it is.
 
-Returns a table of all Containers.  
-The table is indexed by the category index and valued with the Container object.
+***
 
+### Parent:AddFreeSlot()
 
-### Parent:GetContainer(categoryIndex)
-
-Returns the Container object for the given category.
-
-* categoryIndex - index of the category the container represents (integer)
-
-
-### Parent:UpdateContainers()
-
-Initializes a update chain for all "dirty" Containers.
-
-
-### Parent:UpdateContainerPositions()
-
-Updates all (visible) container positions for the Parent.
-
-
-### Parent:GetBags()
-
-Returns a table of all bags on the Parent.  
-The table is indexed by the bag identifier and valued with the Bag object.
-
-
-### Parent:GetBag(bagID)
-
-Returns the bag by identifier.
-
-* bagID - identifier for the bag (integer)
-
-
-### Parent:CreateBag(bagID)
-
-Creates and returns a new bag for the Parent.
-
-* bagID - identifier for the bag to create (integer)
+Adds a [Free Slots](FreeSlots) widget to the Inventory [Container](Container).
