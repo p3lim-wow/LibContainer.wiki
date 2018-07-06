@@ -16,13 +16,13 @@ Utilities:
 - [Item](Item)
 
 [Widgets](Widget):
-- [Assign](Assign)
 - [Auto Deposit](AutoDeposit)
 - [Auto Vendor](AutoVendor)
 - [Bags](Bags)
 - [Currencies](Currencies)
 - [Deposit](Deposit)
 - [Free Slots](FreeSlots)
+- [Mark Known](MarkKnown)
 - [Money](Money)
 - [Positioning](Positioning)
 - [Restack](Restack)
