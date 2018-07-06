@@ -44,15 +44,30 @@ Returns the category index the Slot is attached to a Container for.
 
 ### Slot:UpdateCategory()
 
-Iterates through the available Categories, removes the Slot from the previous Container and adds it
-to the new one.  
-Any categories disabled on the Parent will not be traversed.
+Updates the Slot category with the best suited one (see [Slot:GuessCategory()][Slot#slotguesscategory]).
 
 ***
 
 ### Slot:RemoveCategory()
 
 Removes the Slot from the current Container it is attached to.
+
+***
+
+### Slot:AssignCategory(categoryIndex)
+
+Assigns a persistent category to the Slot's item by index.
+
+* categoryIndex - the index of the category to assign the item in the slot to (integer)
+
+***
+
+### Slot:GuessCategory([ignoreCurrentCategory])
+
+Iterates through the available [Categories](Category) and returns the best suited one for the Slot.  
+Any categories disabled on the Parent will not be traversed.
+
+* ignoreCurrentCategory - flag to not match current category for the Slot (boolean, optional)
 
 ***
 
