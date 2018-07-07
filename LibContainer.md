@@ -1,3 +1,11 @@
+### LibContainer:DisableBlizzard(parentType)
+
+Disables the stock UI for the given parent type (see [Parent:GetType()](Parent#parentgettype)).
+
+* parentType - parent container type (string)
+
+***
+
 ### LibContainer:SetDatabase(globalName)
 
 Set the global name for the database.
@@ -57,12 +65,12 @@ Returns a table of the category, mixed in with the Category mixin.
 
 ***
 
-### LibContainer:New(containerType[, name][, parent])
+### LibContainer:New(parentType[, name][, parent])
 
 Creates and returns a new Parent.
 
-* containerType - type of Parent to represent (string, 'bags'|'bank')
-* name          - name of the Parent (string, optional, default = parent AddOn name + containerType)
+* parentType - type of Parent to represent (string, 'bags'|'bank')
+* name          - name of the Parent (string, optional, default = parent AddOn name + parentType)
 * parent        - parent for the Parent frame (frame|string, optional, default = UIParent)
 
 ***

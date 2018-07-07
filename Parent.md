@@ -5,6 +5,16 @@ where the layout starts to adjust preferences and hook into the rest of the mixi
 
 ***
 
+### Parent:OverrideToggles()
+
+Overrides the methods for toggling the visible state of the stock bags to instead toggle
+the visibility of the Parent container.
+
+This is optional, but highly recommended for typical usage.  
+The layout could instead override the methods themselves and add custom bindings.
+
+***
+
 ### Parent:CreateBag(bagID)
 
 Creates and returns a new bag for the Parent.
@@ -80,7 +90,17 @@ Disables one or more categories by name from the Parent containers.
 
 ### Parent:GetType()
 
-Returns 'bags' or 'bank' depending on which type of parent it is.
+Returns 'bags' or 'bank' depending on which type of parent it is.  
+See [LibContainer:New()](LibContainer#libcontainernew).
+
+***
+
+### Parent:Toggle([force])
+
+Toggles the visibility of the Parent and its containers.  
+Can be forced to show or hide, or just toggle between the states.
+
+* force - flag to force show/hide (boolean, optional)
 
 ***
 
