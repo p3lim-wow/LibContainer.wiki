@@ -62,12 +62,12 @@ Assigns a persistent category to the Slot's item by index.
 
 ***
 
-### Slot:GuessCategory([ignoreCurrentCategory])
+### Slot:GuessCategory([...])
 
 Iterates through the available [Categories](Category) and returns the best suited one for the Slot.  
 Any categories disabled on the Parent will not be traversed.
 
-* ignoreCurrentCategory - flag to not match current category for the Slot (boolean, optional)
+* ... - category name(s) to ignore (string(s), optional)
 
 ***
 

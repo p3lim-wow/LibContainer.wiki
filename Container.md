@@ -145,7 +145,8 @@ Returns the localized name for the Category the container represents.
 
 ### Container:SetSlotSize(width[, height])
 
-Sets the width and height of the Slots in the container.
+Sets the width and height of the Slots in the container.  
+It's adviced to set both the size for the Slot on the Slot and with this method.
 
 * width - width of the slot (integer, default = 37)
 * height - height of the slot (integer, default = width|37)

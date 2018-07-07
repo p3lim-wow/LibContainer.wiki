@@ -1,6 +1,6 @@
-Creates a button that allows the user to sort the bags.  
-Since LibContainer is a category-based bag framework, this functionality doesn't make much sense,
-but it's useful to re-stack items in the bags to save space.
+Creates a button that allows the user to sort the bags or bank.  
+Since LibContainer is a category-based bag framework, sorting functionality doesn't make much sense,
+but it's useful for re-stacking items to save space, hence the name.
 
 Example:
 ```Lua

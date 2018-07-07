@@ -26,12 +26,6 @@ Updates the cooldown frame of all visible slots.
 
 ***
 
-### Bag:UpdateSize()
-
-Updates the amount of slots the bag contains.
-
-***
-
 ### Bag:CreateSlot(slotIndex)
 
 Creates and returns a Slot with the given index.  
