@@ -218,6 +218,25 @@ Returns the horizontal and vertical integers for the directions the Slots should
 
 ***
 
+### Container:SetMaxHeight(amount)
+
+Sets the maximum height the rows of containers can grow.
+
+If the amount is between 0 and 1, it'll be a percentage of the screen height.  
+E.g:  
+If the amount is 0.3 the containers can grow up to 30% of the screen height.  
+If the amount is 500 the contaiers can grow up to 500 pixels.
+
+* amount - amount of pixels or percentage decimal (number, default = 1)
+
+***
+
+### Container:GetMaxHeight()
+
+Gets the maximum height the rows of containers can grow.
+
+***
+
 ### Container:AddWidget(name)
 
 Creates and returns a new object for the widget with the given name.
