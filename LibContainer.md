@@ -65,6 +65,14 @@ Returns a table of the category, mixed in with the Category mixin.
 
 ***
 
+### LibContainer:GetCategoryIndexByName(name)
+
+Returns the category index for a category by name.
+
+* name - name of the category (string)
+
+***
+
 ### LibContainer:New(parentType[, name][, parent])
 
 Creates and returns a new Parent.
