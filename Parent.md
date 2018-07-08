@@ -95,6 +95,14 @@ See [LibContainer:New()](LibContainer#libcontainernew).
 
 ***
 
+### Parent:GetParentOfType(parentType)
+
+Returns the parent of the given type, see [LibContainer:New()](LibContainer#libcontainernew).
+
+* parentType - parent type (string)
+
+***
+
 ### Parent:Toggle([force])
 
 Toggles the visibility of the Parent and its containers.  

@@ -63,6 +63,12 @@ Returns a Color object for the non-empty Item.
 
 ***
 
+### Item:GetItemQualityName()
+
+Returns the non-empty Item's localized quality name.
+
+***
+
 ### Item:GetItemLevel()
 
 Returns the non-empty Item's level.
@@ -72,6 +78,30 @@ Returns the non-empty Item's level.
 ### Item:GetItemTexture()
 
 Returns the non-empty Item's texture path.
+
+***
+
+### Item:GetItemName()
+
+Returns the non-empty Item's name.
+
+***
+
+### Item:GetItemInventoryType()
+
+Returns the non-empty Item's inventory type ID.
+
+***
+
+### Item:GetItemInventoryTypeName()
+
+Returns the non-empty Item's localized inventory type name, if any.
+
+***
+
+### Item:IsItemBound()
+
+Returns true/false if the non-empty Item is bound to the player or not.
 
 ***
 

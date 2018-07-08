@@ -74,3 +74,13 @@ Any categories disabled on the Parent will not be traversed.
 ### Slot:UpdateCooldown()
 
 Updates the cooldown for the Slot.
+
+***
+
+### Slot:OverrideSearch(isMatched)
+
+This is an overridable function that will replace the default search widget
+filtering method, see [Search](Search).
+
+The `isMatched` parameter is a boolean flag if the Slot should be filtered
+or not.

@@ -22,11 +22,16 @@ Resets the database back to the defaults.
 
 ### LibContainer:SetVariable(key, value)
 
+Sets the variable value by key.
+
+* key   - savedvariable key (string)
+* value - savedvariable value (string|number|boolean)
 
 ***
 
 ### LibContainer:GetVariable(key)
 
+Returns the variable value by key.
 
 ***
 
@@ -83,7 +88,7 @@ Creates and returns a new Parent.
 
 ***
 
-### LibContainer:RegisterWidget(name, enableFunc, disableFunc, updateFunc)
+### LibContainer:RegisterWidget(name, enableFunc[, disableFunc][, updateFunc][, createFunc])
 
 Registers a new widget with the given name.
 
@@ -91,3 +96,4 @@ Registers a new widget with the given name.
 * enableFunc  - function which is run when the widget is created (function)
 * disableFunc - function which is run when the widget is disabled (function, optional)
 * updateFunc  - function which is run on event updates (function, optional)
+* createFunc  - function which creates and returns the widget (function, optional)
