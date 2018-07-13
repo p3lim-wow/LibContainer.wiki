@@ -73,6 +73,12 @@ Assigns a persistent category to the Slot's item by index.
 
 ***
 
+### Slot:ClearCategory()
+
+Clears any persistent category assigned to the Slot's item.
+
+***
+
 ### Slot:GuessCategory([...])
 
 Iterates through the available [Categories](Category) and returns the best suited one for the Slot.  
