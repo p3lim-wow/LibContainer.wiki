@@ -112,6 +112,12 @@ Can be forced to show or hide, or just toggle between the states.
 
 ***
 
+### Parent:AddBagSlots()
+
+Adds a [BagSlot](BagSlot) widget to the Parent.
+
+***
+
 ### Parent:AddFreeSlot()
 
 Adds a [Free Slots](FreeSlots) widget to the Inventory [Container](Container).

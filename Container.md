@@ -5,6 +5,17 @@ Performance and efficiency are top priorities for this mixin, as it needs to res
 itself, as well as all the [Slots](Slot) that are anchored to it. As such, it's only updated when
 there's been a [Slot](Slot) change.
 
+- Callbacks:
+   - On [Container](Container):
+      - `PreUpdateSize(Container)` - Fires before a container size is changed.
+      - `PostUpdateSize(Container)` - Fires after a container size is changed.
+      - `PreUpdateSlotPositions(Container)` - Fires before a container's slots are positioned.
+      - `PostUpdateSlotPositions(Container)` - Fires after a container's slots are positioned.
+   - On [Parent](Parent):
+      - `PreUpdateContainerPositions(Parent)` - Fires before all visible containers are positioned.
+      - `PostUpdateContainerPositions(Parent)` - Fires after all visible containers are positioned.
+      - `PostCreateContainer(Container)` - Fires after a container is created.
+
 ***
 
 ### Container:AddSlot(Slot)
@@ -234,6 +245,12 @@ If the amount is 500 the contaiers can grow up to 500 pixels.
 ### Container:GetMaxHeight()
 
 Gets the maximum height the rows of containers can grow.
+
+***
+
+### Container:GetID()
+
+Returns the category index for the container.
 
 ***
 

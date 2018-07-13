@@ -6,6 +6,17 @@ cached in some form, and updates are only done in batches to prevent unnecessary
 
 Slots are parented to a [Bag](Bag), and are anchored to [Containers](Container).
 
+- Callbacks:
+   - On [Slot](Slot):
+      - `PreUpdateVisibility(Slot)` - Fired before a slot has its visibility altered.
+      - `PostUpdateVisibility(Slot)` - Fired after a slot has its visibility altered.
+      - `PreUpdate(Slot)` - Fired before a slot is updated.
+      - `PostUpdate(Slot)` - Fired after a slot is updated.
+      - `PreUpdateCooldown(Slot)` - Fired before a slot has its cooldown update.
+      - `PostUpdateCooldown(Slot)` - Fired after a slot has its cooldown update.
+   - On [Parent](Parent):
+      - `PostCreateSlot(Slot)` - Fired after a slot is created.
+
 ***
 
 ### Slot:UpdateVisibility()
@@ -74,6 +85,12 @@ Any categories disabled on the Parent will not be traversed.
 ### Slot:UpdateCooldown()
 
 Updates the cooldown for the Slot.
+
+***
+
+### Slot:GetID()
+
+Returns the [Slot](Slot)'s index.
 
 ***
 

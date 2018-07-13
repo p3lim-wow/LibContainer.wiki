@@ -14,6 +14,12 @@ Returns the Slot object by index.
 
 ***
 
+### Bag:GetSlots()
+
+Returns a table of all Slot objects for the Bag.
+
+***
+
 ### Bag:UpdateSlots()
 
 Updates all slots.
@@ -23,6 +29,12 @@ Updates all slots.
 ### Bag:UpdateCooldowns()
 
 Updates the cooldown frame of all visible slots.
+
+***
+
+### Bag:GetID()
+
+Returns the [Bag](Bag)'s ID.
 
 ***
 
