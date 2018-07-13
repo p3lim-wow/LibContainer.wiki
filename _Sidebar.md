@@ -19,6 +19,7 @@ Utilities:
 - [Auto Deposit](AutoDeposit)
 - [Auto Vendor](AutoVendor)
 - [Bags](Bags)
+- [BagSlot](BagSlot)
 - [Currencies](Currencies)
 - [Deposit](Deposit)
 - [Free Slots](FreeSlots)
